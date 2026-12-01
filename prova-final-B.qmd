@@ -1,0 +1,60 @@
+---
+# title: "BO414 – Ecologia de Comunidades"
+# subtitle: "Prova Final / 2ª Chamada – Versão B"
+lang: pt-BR
+format:
+  pdf:
+    documentclass: article
+    papersize: a4
+    geometry: margin=1.8cm
+    fontsize: 11pt
+---
+
+**Aluno(a):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ **Data:** \_\_\_/\_\_\_/\_\_\_\_\_
+
+*Responda todas as questões. Nas questões de cálculo, apresente o passo a passo. É permitido o uso de calculadora básica.*
+
+## Questão 1 – Interações e teias alimentares (2,0 pts)
+
+Explique como a competição, a predação e o mutualismo moldam as comunidades. Em seguida, discuta a relação entre a estrutura trófica (cascata trófica, espécies-chave, onivoria) e a estabilidade das teias alimentares, usando um exemplo de ecossistema brasileiro.
+
+## Questão 2 – Nicho, teoria neutra e macroecologia (2,0 pts)
+
+(a) Resuma as premissas da teoria neutra (equivalência funcional, deriva ecológica, limitação de dispersão) e contraste-as com as da teoria de nicho. 
+
+## Questão 3 – Padrões no espaço e no tempo (2,0 pts)
+
+(a) Discuta dois padrões de riqueza de espécies no espaço (gradiente latitudinal, relação espécie-área ou gradiente altitudinal) e um padrão no tempo (sucessão ou turnover temporal). (b) Diferencie diversidade taxonômica, funcional e filogenética e explique por que duas comunidades com a mesma riqueza podem diferir funcionalmente.
+
+## Questão 4 – Diversidade verdadeira (2,0 pts)
+
+Duas áreas foram amostradas com $N = 100$ indivíduos cada:
+
+| Espécie | Área P (restauração) | Área Q (invadida) |
+|---|:---:|:---:|
+| 1 | 50 | 85 |
+| 2 | 30 | 10 |
+| 3 | 10 | 5 |
+| 4 | 10 | 0 |
+
+a) Calcule $S$ e os $p_i$ de cada área e esboce as curvas de rank-abundância.
+
+b) Calcule $H' = -\sum p_i \ln p_i$, $D = \sum p_i^2$ e $1-D$.
+
+c) Converta em números de Hill: ${}^0D$, ${}^1D = e^{H'}$ e ${}^2D = 1/D$.
+
+d) Discuta qual área tem maior diversidade e por que os números de Hill são mais informativos que $H'$ e $1-D$ para gestores.
+
+## Questão 5 – Diversidade beta e funcional (2,0 pts)
+
+Três locais apresentam as seguintes espécies:
+
+| Local | Espécies presentes |
+|---|---|
+| L1 | 1, 2, 3, 4, 5 |
+| L2 | 4, 5, 6 |
+| L3 | 6, 7 |
+
+Calcule $\bar\alpha$, $\gamma$, $\beta_W = \gamma/\bar\alpha$ e $\beta_L = \gamma - \bar\alpha$ (riqueza) e explique o significado de cada $\beta$.
+
+

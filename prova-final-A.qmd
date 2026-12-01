@@ -1,0 +1,62 @@
+---
+# title: "BO414 – Ecologia de Comunidades"
+# subtitle: "Prova Final / 2ª Chamada – Versão A"
+lang: pt-BR
+format:
+  pdf:
+    documentclass: article
+    papersize: a4
+    geometry: margin=1.8cm
+    fontsize: 11pt
+---
+
+**Aluno(a):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ **Data:** \_\_\_/\_\_\_/\_\_\_\_\_
+
+*Responda todas as questões. Nas questões de cálculo, apresente o passo a passo. É permitido o uso de calculadora básica.*
+
+## Questão 1 – Interações e teias alimentares (2,0 pts)
+
+Defina comunidade ecológica e explique como as interações entre espécies (competição, predação, mutualismo e facilitação) e a estrutura das teias alimentares (cascatas tróficas, espécies-chave, conectância) influenciam a composição, a estrutura e a estabilidade das comunidades. Use pelo menos um exemplo.
+
+## Questão 2 – Nicho, teoria neutra e síntese (2,0 pts)
+
+Compare a teoria de nicho e a teoria neutra quanto às premissas e às previsões sobre a estrutura das comunidades. Em seguida, explique de que forma uma síntese conceitual (seleção, deriva, dispersão e especiação) permite integrar as duas abordagens.
+
+## Questão 3 – Padrões de diversidade (2,0 pts)
+
+(a) Descreva dois padrões macroecológicos ou espaciais da riqueza de espécies (por exemplo, gradiente latitudinal e relação espécie-área) e um mecanismo que os explique. (b) Aponte duas diferenças entre comunidades terrestres e aquáticas. (c) Explique como a diversidade funcional e a filogenética complementam a diversidade taxonômica.
+
+## Questão 4 – Diversidade verdadeira (2,0 pts)
+
+Duas comunidades arbóreas foram amostradas com $N = 100$ indivíduos cada:
+
+| Espécie | Comunidade X (floresta) | Comunidade Y (pastagem) |
+|---|:---:|:---:|
+| 1 | 40 | 70 |
+| 2 | 30 | 20 |
+| 3 | 20 | 10 |
+| 4 | 10 | 0 |
+
+a) Calcule $S$ e as abundâncias relativas $p_i$ de cada comunidade e esboce as curvas de rank-abundância.
+
+b) Calcule $H' = -\sum p_i \ln p_i$, $D = \sum p_i^2$ e $1-D$.
+
+c) Calcule os números de Hill: ${}^0D = S$, ${}^1D = e^{H'}$ e ${}^2D = 1/D$.
+
+d) Interprete os resultados em termos de riqueza, equitabilidade e dominância.
+
+## Questão 5 – Diversidade beta e funcional (2,0 pts)
+
+Três locais de uma paisagem apresentam as seguintes espécies:
+
+| Local | Espécies presentes |
+|---|---|
+| L1 | 1, 2, 3, 4 |
+| L2 | 3, 4, 5 |
+| L3 | 5, 6 |
+
+a) Calcule $\bar\alpha$, $\gamma$, $\beta_W = \gamma/\bar\alpha$ e $\beta_L = \gamma - \bar\alpha$ (riqueza) e explique o significado de cada $\beta$.
+
+b) Calcule o índice de Jaccard $J = a/(a+b+c)$ entre L1 e L2 e entre L1 e L3.
+
+
